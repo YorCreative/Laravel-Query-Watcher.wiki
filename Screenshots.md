@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/YorCreative">
-    <img src="content/discord_notification_console.png" alt="Logo" width="223" height="300">
+   ![Discord Console Notification Screenshot ](https://github.com/YorCreative/Laravel-Query-Watcher/blob/main/content/discord_notification_console.png)
   </a>
 </div>
 <br>
