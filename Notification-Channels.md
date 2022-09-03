@@ -48,6 +48,24 @@ Put your logic into the notify method as shown.
     }
 ```
 
+### Register the Channel
+
+Auto discovery is planned but till that gets implemented, you will need to add the new Notification Channel to the `getChannels` Collection in the [Channel Service](https://github.com/YorCreative/Laravel-Query-Watcher/blob/main/src/Services/ChannelService.php)
+
+```php
+    /**
+     * @return Collection
+     */
+    protected static function getChannels(): Collection
+    {
+        return new Collection([
+            new Discord(),
+            new Slack()
+        ]);
+    }
+```
+
+
 _The NotificationStrategy will handle the rest._
 
 
