@@ -2,7 +2,7 @@
 
 Please review and understand that the major lift with adding additional notification channels is already done with the [NotificationStrategy](https://github.com/YorCreative/Laravel-Query-Watcher/blob/main/src/Strategies/NotificationStrategy/NotificationStrategy.php) class.
 
-## Steps to Add new Notification Channels 
+## New Notification Channels 
 
 ### Modifying the Configuration File
 
